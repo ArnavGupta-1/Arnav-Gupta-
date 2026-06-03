@@ -1,0 +1,6 @@
+{
+  "name": "Meta-Prompt Engineer",
+  "description": "An AI-powered tool to craft professional, structured prompt templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
